@@ -1,0 +1,25 @@
+ELDRATH: LOST CHILD — VERSÃO WEB INSTALÁVEL (PWA)
+
+O que vem neste pacote:
+- index.html: seu jogo original, com metadados para instalação.
+- manifest.webmanifest: nome, ícone, tela cheia e orientação horizontal.
+- sw.js: cache para permitir que o app abra offline depois da primeira visita.
+- icons/: ícones criados a partir da arte de apresentação do jogo.
+
+IMPORTANTE
+Este pacote ainda precisa ser publicado em um site HTTPS para que o navegador permita instalar o PWA. Não é um APK Android.
+
+PUBLICAR SEM INSTALAR PROGRAMAS (opção simples: GitHub Pages)
+1. Entre em https://github.com/ e crie uma conta ou faça login.
+2. Crie um repositório novo chamado eldrath-lost-child.
+3. Envie TODOS os arquivos e a pasta deste ZIP para a raiz do repositório (não envie o ZIP fechado).
+4. No repositório, abra Settings > Pages.
+5. Em Build and deployment, selecione Deploy from a branch; escolha a branch main e a pasta /(root), depois Save.
+6. Aguarde o endereço do site aparecer na mesma página. Abra esse endereço no Chrome do celular.
+7. No Chrome Android, abra o menu ⋮ e escolha "Instalar app" ou "Adicionar à tela inicial".
+
+DICA
+O jogo foi preparado para exibição horizontal. No celular, gire a tela para paisagem.
+
+OBSERVAÇÃO
+A primeira abertura precisa de internet. Depois que o cache terminar, o app poderá abrir offline; recursos externos como as fontes do Google podem continuar dependendo de internet.
